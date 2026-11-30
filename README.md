@@ -16,5 +16,15 @@ Backlog:
     - [ ] Create/find assets
     - [ ] Set up player movement
     - [ ] Restrict camera
-    - [ ] Pick-ups/coins/items                                   
+    - [ ] Pick-ups/coins/items
+    - **Sprint 10**
+    - [ ] Enemy and Coin sprites + animations
+    - [ ] Death on fall
+    - [ ] Pause menu
+    - [ ] Main menu
+    - [ ] Power-ups
+    - [ ] All levels + secret level
+    - [ ] Create Boss
+    - [ ] Extra health pick-ups
+    - [ ] Implement Character hurt animation/turn it red                                  
         
