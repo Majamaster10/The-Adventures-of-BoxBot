@@ -26,5 +26,11 @@ Backlog:
     - [ ] All levels + secret level
     - [ ] Create Boss
     - [ ] Extra health pick-ups
-    - [ ] Implement Character hurt animation/turn it red                                  
+    - [ ] Implement Character hurt animation/turn it red
+    - **If we have time**
+    - [ ] SFX
+    - [ ] Checkpoints
+    - [ ] Collectables
+    - [ ] Customizable Skins
+    - [ ] Save Game                                 
         
